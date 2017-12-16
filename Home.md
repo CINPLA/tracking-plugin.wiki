@@ -43,4 +43,54 @@ When within the selected circles, the tracking cue becomes red and TTL events ar
 
 ## Bonsai
 
+The Bonsai scripts that we provide are relatively plug-and-play. Install Bonsai and start `tracking.bonsai` script. You will need to install the following libraries with the package manager:
+
+- Vision Library
+- Vision Design Library
+- PointGrey
+- Osc Library
+- Osc Design Library
+- Scripting Library
+
+When you launch the `tracking.bonsai` script this is the workflow. It basically processes the image to extract a green and a red LEDs. If you have different colors you can change the _Green_ and _Red_ nodes. Then the centroid of the largest area of green and red pixels are packed together and sent via OSC signals (Open sound Control).
+[[https://github.com/CINPLA/tracking-plugins/blob/master/Wiki/images/bonsai_workflow.png]]
+
+We provide a second script (`osc.bonsai`) which sets up two OSC ports:
+
+- RedPort: port=27020, address='/red', ip_address='localhost'
+- GreenPort: port=27021, address='/green', ip_address='localhost'
+
+You can change, add, remove ports from the right panel as shown in the next figure.
+[[https://github.com/CINPLA/tracking-plugins/blob/master/Wiki/images/bonsai_osc_ports.png]]
+
+Press play to start acquiring camera frames and to send them to the Open Ephys GUI.
+
 ## Python
+
+We suggest to you record your data using the **binary** RecordEngine in the Open Ephys. For that we provide a Python library, in  the `Python/` folder called `pyopenephys.py`.
+
+It takes only a few lines of code to parse a recorded Open Ephys **binary** file:
+
+**TODO** show how to plot analog signals and digital, explain probe-file
+
+```
+import pyopenephys
+import matplotlib.pylab as plt
+
+file = pyopenephys.File('path-to-recording-folder', 'path-to-probefile')
+
+#extract experiments
+experiments = file.experiments
+
+#extract recordings from experiment 1 (0 in Python)
+recordings = experiments[0].recordings
+
+#access analog, digital, and tracking signals from recording 1 
+analog = recordings[0].analog_signals
+digital = recordings[0].digital_signals
+tracking = recordings[0].tracking_signals
+
+#plot tracking source 1
+source_1 = tracking[0]
+plt.plot(source_1[0], source_1[1])
+```
