@@ -13,7 +13,7 @@ Add and delete new sources using the `+` and `-` buttons. Set the port, address,
 
 Note that the Tracking Port only support 'localhost' at the moment.
 
-[[https://github.com/CINPLA/tracking-plugin/Wiki/images/trackingport.png]]
+[[https://github.com/CINPLA/tracking-plugins/blob/master/Wiki/images/trackingport.png]]
 
 ### Tracking Visualizer
 The Tracking Visualizer displays the tracking data received from the Tracking Port (or any other plugin sending Tracking Data binary events) in real-time. The available Tracking Data sources are shown in the `Sources` list box on the left and multiple selection is allowed. The `clear` button clears the path trajectories. Note that by clicking the `clear` button the data are not lost, as they are saved by the Tracking Port plugin.
