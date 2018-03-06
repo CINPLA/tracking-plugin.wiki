@@ -71,26 +71,20 @@ We suggest to you record your data using the **binary** RecordEngine in the Open
 
 It takes only a few lines of code to parse a recorded Open Ephys **binary** file:
 
-**TODO** show how to plot analog signals and digital, explain probe-file
-
 ```
 import pyopenephys
+file = pyopenephys.File("path-to-recording-folder")
+# experiment 1 (0 in Python)
+experiment1 = file.experiments[0]
+# recording 1 
+recording1 = experiment1.recordings[0]
+
+analog_signals = recording1.analog_signals
+events_data = recording1.events
+tracking_data = recording1.tracking
+
+# plot tracking source 1
 import matplotlib.pylab as plt
-
-file = pyopenephys.File('path-to-recording-folder', 'path-to-probefile')
-
-#extract experiments
-experiments = file.experiments
-
-#extract recordings from experiment 1 (0 in Python)
-recordings = experiments[0].recordings
-
-#access analog, digital, and tracking signals from recording 1 
-analog = recordings[0].analog_signals
-digital = recordings[0].digital_signals
-tracking = recordings[0].tracking_signals
-
-#plot tracking source 1
-source_1 = tracking[0]
-plt.plot(source_1[0], source_1[1])
+source_1 = tracking_data[0]
+plt.plot(source_1.x, source_1.y)
 ```
