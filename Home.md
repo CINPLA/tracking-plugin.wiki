@@ -65,9 +65,15 @@ You can change, add, remove ports from the right panel as shown in the next figu
 
 Press play to start acquiring camera frames and to send them to the Open Ephys GUI.
 
-## Python
+## Pyopenephys Python package
 
-We suggest to you record your data using the **binary** RecordEngine in the Open Ephys. For that we provide a Python library, in  the `Python/` folder called `pyopenephys.py`.
+We suggest to you record your data using the **binary** RecordEngine in the Open Ephys. For that we provide a Python library, in  the called `pyopenephys.py`.
+
+In order to install it run these commands from the terminal:
+
+`cd py-open-ephys` 
+
+`python setup.py install`
 
 It takes only a few lines of code to parse a recorded Open Ephys **binary** file:
 
