@@ -5,6 +5,10 @@ The tracking-plugin repository contains everything you need to integrate animal 
 ## Installation
 To install the plugin, copy the Tracking folder in the `Sources/Plugins` folder of the Open Ephys GUI and follow these steps:  [Installation - Open Ephys GUI](https://open-ephys.atlassian.net/wiki/spaces/OEW/pages/491544/Installation)
 
+To build the Tracking plugin in Visual Studio...
+
+# Camera setup
+
 ## Tracking plugins
 
 ### Tracking Port
