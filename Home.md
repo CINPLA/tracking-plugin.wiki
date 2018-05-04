@@ -7,7 +7,7 @@ To install the plugin, copy the Tracking folder in the `Sources/Plugins` folder 
 
 To build the Tracking plugin in Visual Studio...
 
-# Camera setup
+### Camera setup
 
 ## Tracking plugins
 
