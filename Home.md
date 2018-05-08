@@ -9,6 +9,8 @@ To build the Tracking plugin in Visual Studio...
 
 ### Camera setup
 
+- how to activate the triggers from PointGrey software
+
 ## Tracking plugins
 
 ### Tracking Port
