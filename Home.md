@@ -24,6 +24,8 @@ ws2_32.lib
 winmm.lib
 ```
 
+**TODO: provide binaries for plugins (and Open Ephys) as a zip**
+
 
 ### Camera setup
 
