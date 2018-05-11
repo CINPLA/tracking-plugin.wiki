@@ -2,16 +2,31 @@
 
 The tracking-plugin repository contains everything you need to integrate animal tracking in open-field experiments in the Open Ephys system (http://www.open-ephys.org/). We also provide a Bonsai script (http://bonsai-rx.org/)  to extract LED position from a Pointgrey camera and input the tracking data in the Open Ephys GUI.
 
+## System Overview
+
+[[https://github.com/CINPLA/tracking-plugins/blob/master/Wiki/images/system_cl_draw.png]]
+
+
 ## Installation
 To install the plugin, copy the Tracking folder in the `Sources/Plugins` folder of the Open Ephys GUI and follow these steps:  [Installation - Open Ephys GUI](https://open-ephys.atlassian.net/wiki/spaces/OEW/pages/491544/Installation)
 
 To build the Tracking plugin follow these instructions (https://open-ephys.atlassian.net/wiki/spaces/OEW/pages/46596122/Plugin+build+files).
 
-In Visual Studio:
+If you are using Visual Studio 2013, in order to build the **Tracking Port** module, that uses windows sockets library, you might need to manually link to two libraries. From the `Project Explorer`, right click on the `Tracking` plugin and select `Properties->Linker->Input->Additional Dependencies` and add the following libraries:
+
+```
+ws2_32.lib
+winmm.lib
+```
+
 
 ### Camera setup
 
-- how to activate the triggers from PointGrey software
+The Flea3 PointGrey camera (https://www.ptgrey.com/) needs to be connected to the workstation via USB port. (Other PointGrey cameras such as Spinnaker are supported by Bonsai).
+
+To download the drivers and set-up the camera, download the FlyCapture (or Spinnaker SDK) from https://www.ptgrey.com/support/downloads (select your camera model and OS).
+
+From the FlyCapture software, you can activate GPIO triggers that can be recorded with the Open Ephys board for precise synchronization, and change the frame rate.
 
 ## Tracking plugins
 
