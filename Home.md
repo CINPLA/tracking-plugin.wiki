@@ -4,8 +4,13 @@ The tracking-plugin repository contains everything you need to integrate animal 
 
 ## System Overview
 
-[[https://github.com/CINPLA/tracking-plugins/blob/master/Wiki/images/system_cl_draw.png]]
+[[https://github.com/CINPLA/tracking-plugins/blob/master/Wiki/images/system_cl.png]]
 
+In the figure we show a block diagram of the system. 
+The animal needs to be equipped with recording electrodes and two LEDs. 
+The electrophysiology data are recorded with the Open Ephys acquisition board (via the Intan headstage) and sent to the Open Ephys GUI. 
+The tracking data are measured with a PointGrey camera and processed with Bonsai, which sends positions to the Open Ephys GUI. 
+For closed-loop experiments, the Open Ephys GUI controls the Pulse Pal stimulator, whose pulses are also recorded using the Open Ephys I/O board. Synchronization between tracking and electrophysiology is performed by recording the camera shutter events using the Open Ephys I/O board.
 
 ## Installation
 To install the plugin, copy the Tracking folder in the `Sources/Plugins` folder of the Open Ephys GUI and follow these steps:  [Installation - Open Ephys GUI](https://open-ephys.atlassian.net/wiki/spaces/OEW/pages/491544/Installation)
