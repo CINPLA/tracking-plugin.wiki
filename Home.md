@@ -2,7 +2,7 @@
 
 The tracking-plugin repository contains everything you need to integrate animal tracking in open-field experiments in the Open Ephys system (http://www.open-ephys.org/). We also provide a Bonsai script (http://bonsai-rx.org/)  to extract LED position from a Pointgrey camera and input the tracking data in the Open Ephys GUI.
 
-[*Installation](#Installation)  [*Camera setup](#Camera-setup)  [*Tracking plugins](#Tracking-plugins)   [*Bonsai](#Bonsai)
+[*Installation](#installation)  [*Camera setup](#camera-setup)  [*Tracking plugins](#tracking-plugins)   [*Bonsai](#bonsai)
 ## System Overview
 
 [[https://github.com/CINPLA/tracking-plugins/blob/master/Wiki/images/system_cl.png]]
