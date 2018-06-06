@@ -2,7 +2,12 @@
 
 The tracking-plugin repository contains everything you need to integrate animal tracking in open-field experiments in the Open Ephys system (http://www.open-ephys.org/). We also provide a Bonsai script (http://bonsai-rx.org/)  to extract LED position from a Pointgrey camera and input the tracking data in the Open Ephys GUI. Bonsai runs only on windows computers, so but you can use the open ephys on linux with a different tracking software.
 
-[*Installation](#installation)  [*Camera setup](#camera-setup)  [*Tracking plugins](#tracking-plugins)   [*Bonsai](#bonsai)
+* [Installation of Open Ephys GUI](#installation)
+* [Tracking plugins](#tracking-plugins)   
+* [Camera setup](#camera-setup)
+* [Bonsai](#bonsai)
+* [Pyopenephys Python package] (#pyopenephys-python-package)
+
 ## System Overview
 
 [[https://github.com/CINPLA/tracking-plugins/blob/master/Wiki/images/system_cl.png]]
@@ -27,14 +32,6 @@ winmm.lib
 
 **TODO: provide binaries for plugins (and Open Ephys) as a zip**
 
-
-### Camera setup
-
-The Flea3 PointGrey camera (https://www.ptgrey.com/) needs to be connected to the workstation via USB port. (Other PointGrey cameras such as Spinnaker are supported by Bonsai).
-
-To download the drivers and set-up the camera, download the FlyCapture (or Spinnaker SDK) from https://www.ptgrey.com/support/downloads (select your camera model and OS).
-
-From the FlyCapture software, you can activate GPIO triggers that can be recorded with the Open Ephys board for precise synchronization, and change the frame rate.
 
 ## Tracking plugins
 
@@ -71,6 +68,14 @@ When within the selected circles, the tracking cue becomes red and TTL events ar
 - **GAUSSIAN** stimulation: the frequency of the TTL train is gaussian modulated. When the position is in the center of each circle, the frequency is `fmax`, when it is on the border of a circle the frequency is `sd` * `fmax`. In the case displayed in the following figure, the frequency in the center is 2 Hz and the frequency on the borders is 0.5 * 2 = 1 Hz. In this mode, the colors of the circles are graded, darker in the center and lighter on the borders.
 
 [[https://github.com/CINPLA/tracking-plugin/blob/master/Wiki/images/stimgauss.png]]
+
+### Camera setup
+
+The Flea3 PointGrey camera (https://www.ptgrey.com/) needs to be connected to the workstation via USB port. (Other PointGrey cameras such as Spinnaker are supported by Bonsai).
+
+To download the drivers and set-up the camera, download the FlyCapture (or Spinnaker SDK) from https://www.ptgrey.com/support/downloads (select your camera model and OS).
+
+From the FlyCapture software, you can activate GPIO triggers that can be recorded with the Open Ephys board for precise synchronization, and change the frame rate.
 
 ## Bonsai
 
