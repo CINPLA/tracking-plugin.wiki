@@ -6,7 +6,7 @@ The tracking-plugin repository contains everything you need to integrate animal 
 * [Tracking plugins](#tracking-plugins)   
 * [Camera setup](#camera-setup)
 * [Bonsai](#bonsai)
-* [Pyopenephys Python package] (#pyopenephys-python-package)
+* [Pyopenephys python package](#pyopenephys-python-package)
 
 ## System Overview
 
@@ -69,7 +69,7 @@ When within the selected circles, the tracking cue becomes red and TTL events ar
 
 [[https://github.com/CINPLA/tracking-plugin/blob/master/Wiki/images/stimgauss.png]]
 
-### Camera setup
+## Camera setup
 
 The Flea3 PointGrey camera (https://www.ptgrey.com/) needs to be connected to the workstation via USB port. (Other PointGrey cameras such as Spinnaker are supported by Bonsai).
 
@@ -101,7 +101,7 @@ You can change, add, remove ports from the right panel as shown in the next figu
 
 Press play to start acquiring camera frames and to send them to the Open Ephys GUI.
 
-## Pyopenephys Python package
+## Pyopenephys python package
 
 We suggest to you record your data using the **binary** RecordEngine in the Open Ephys. For that we provide a Python library, in  the called `pyopenephys.py`.
 
