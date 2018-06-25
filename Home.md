@@ -130,3 +130,18 @@ import matplotlib.pylab as plt
 source_1 = tracking_data[0]
 plt.plot(source_1.x, source_1.y)
 ```
+
+# References
+
+Our preprint is available here: https://www.biorxiv.org/content/early/2018/06/07/340141
+
+```
+@article{buccino2018open,
+  title={Open source modules for tracking animal behavior and closed-loop stimulation based on Open Ephys and Bonsai},
+  author={Buccino, Alessio Paolo and Lepperod, Mikkel Elle and Dragly, Svenn-Arne and Hafliger, Philipp Dominik and Fyhn, Marianne and Hafting, Torkel},
+  journal={bioRxiv},
+  pages={340141},
+  year={2018},
+  publisher={Cold Spring Harbor Laboratory}
+}
+```
