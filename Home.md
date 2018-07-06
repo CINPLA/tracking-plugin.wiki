@@ -26,14 +26,15 @@ To build the Tracking plugin follow these instructions (https://open-ephys.atlas
 If you are using Visual Studio 2013, in order to build the **Tracking Port** module, that uses windows sockets library, you might need to manually link to two libraries. From the `Project Explorer`, right click on the `Tracking` plugin and select `Properties->Linker->Input->Additional Dependencies` and add the following libraries:
 
 ```
-ws2_32.lib
-winmm.lib
+Ws2_32.lib
+Winmm.lib
 ```
 
-**TODO: provide binaries for plugins (and Open Ephys) as a zip**
+### Windows binaries
 
+We also provide pre-compiled 64bit binaries. You can unzip the `Open-Ephys-Tracking_win_Releasex64.zip` in the `Binaries` folder and run the `open-ephys.exe` in the `open-ephys` folder. The Tracking plugin .dll is included and you should be able to add the Tracking modules to the Open Ephys signal chain. In the `bonsai` folder there are the bonsai scripts.
 
-## Tracking plugins
+## Tracking plugin
 
 ### Tracking Port
 The Tracking Port plugin allows to stream tracking data into the GUI. The data are streamed from an OSC (Open Sound Message) server and each packet contains 4 floats: x, y positions, width, and height of the field.
