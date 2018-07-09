@@ -32,7 +32,7 @@ Winmm.lib
 
 ### Windows binaries
 
-We also provide pre-compiled 64bit binaries. You can unzip the `Open-Ephys-Tracking_win_Releasex64.zip` in the `Binaries` folder and run the `open-ephys.exe` in the `open-ephys` folder. The Tracking plugin .dll is included and you should be able to add the Tracking modules to the Open Ephys signal chain. In the `bonsai` folder there are the bonsai scripts.
+We also provide pre-compiled 64bit binaries in the VS2013 [branch](https://github.com/CINPLA/tracking-plugin/tree/VS2013). You can unzip the `Open-Ephys-Tracking_win_Releasex64.zip` in the `Binaries` folder and run the `open-ephys.exe` in the `open-ephys` folder. The Tracking plugin .dll is included and you should be able to add the Tracking modules to the Open Ephys signal chain. In the `bonsai` folder there are the bonsai scripts.
 
 ## Tracking plugin
 
