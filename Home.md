@@ -106,7 +106,7 @@ Press play to start acquiring camera frames and to send them to the Open Ephys G
 
 We suggest to you record your data using the **binary** RecordEngine in the Open Ephys. For that we provide a Python library, in  the called `pyopenephys.py`.
 
-In order to install it run these commands from the terminal:
+In order to install it run these commands from the terminal (it requires quantities, numpy, xmljson and matplotlib packages):
 
 `cd py-open-ephys` 
 
@@ -116,7 +116,7 @@ It takes only a few lines of code to parse a recorded Open Ephys **binary** file
 
 ```
 import pyopenephys
-file = pyopenephys.File("path-to-recording-folder")
+file = pyopenephys.File(r"path-to-recording-folder") 
 # experiment 1 (0 in Python)
 experiment1 = file.experiments[0]
 # recording 1 
@@ -130,19 +130,25 @@ tracking_data = recording1.tracking
 import matplotlib.pylab as plt
 source_1 = tracking_data[0]
 plt.plot(source_1.x, source_1.y)
+plt.show()
 ```
 
 # References
 
-Our preprint is available here: https://www.biorxiv.org/content/early/2018/06/07/340141
+Our article is available here: http://iopscience.iop.org/article/10.1088/1741-2552/aacf45/meta
 
 ```
-@article{buccino2018open,
+
+  	
+@article{1741-2552-15-5-055002,
+  author={Alessio Paolo Buccino and Mikkel Elle Lepperød and Svenn-Arne Dragly and Philipp Häfliger and Marianne Fyhn and Torkel Hafting},
   title={Open source modules for tracking animal behavior and closed-loop stimulation based on Open Ephys and Bonsai},
-  author={Buccino, Alessio Paolo and Lepperod, Mikkel Elle and Dragly, Svenn-Arne and Hafliger, Philipp Dominik and Fyhn, Marianne and Hafting, Torkel},
-  journal={bioRxiv},
-  pages={340141},
+  journal={Journal of Neural Engineering},
+  volume={15},
+  number={5},
+  pages={055002},
+  url={http://stacks.iop.org/1741-2552/15/i=5/a=055002},
   year={2018},
-  publisher={Cold Spring Harbor Laboratory}
 }
+	
 ```
