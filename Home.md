@@ -106,7 +106,7 @@ Press play to start acquiring camera frames and to send them to the Open Ephys G
 
 We suggest to you record your data using the **binary** RecordEngine in the Open Ephys. For that we provide a Python library, in  the called `pyopenephys.py`.
 
-In order to install it run these commands from the terminal (it requires quantities, numpy, xmljson and matplotlib packages):
+In order to install it run these commands from the terminal (it requires `quantities, numpy, scipy, xmljson` and `matplotlib` packages):
 
 `cd py-open-ephys` 
 
