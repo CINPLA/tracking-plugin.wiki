@@ -76,6 +76,8 @@ The Flea3 PointGrey camera (https://www.ptgrey.com/) needs to be connected to th
 
 To download the drivers and set-up the camera, download the FlyCapture (or Spinnaker SDK) from https://www.ptgrey.com/support/downloads (select your camera model and OS).
 
+**IMPORTANT:** the Bonsai FlyCapture package has combatibility issues with the FlyCapture SDK version > 2.11. Intall the SDK 2.11 from here: https://groups.google.com/forum/#!msg/bonsai-users/Wq2Bo1DnCD8/jb0BfvIVAgAJ
+
 From the FlyCapture software, you can activate GPIO triggers that can be recorded with the Open Ephys board for precise synchronization, and change the frame rate.
 
 ## Bonsai
